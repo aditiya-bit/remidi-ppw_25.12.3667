@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran - PMB Amikom Yogyakarta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="top-header">
+        support@amikom.ac.id | (0274) 884201
+    </header>
+    <nav>
+        <div class="logo">
+            AMIKOM Yogyakarta
+        </div>
+        <ul class="nav-menu">
+            <li>
+                <a href="index.html">
+                    Beranda
+                </a>
+            </li>
+            <li>
+                <a href="pendaftaran.html" class="active">
+                    Pendaftaran
+                </a>
+            </li>
+            <li>
+                <a href="aboutus.html">
+                    About Us
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <section class="page-title">
+        <p>FORMULIR PMB</p>
+        <h1>
+            Pendaftaran Mahasiswa Baru
+        </h1>
+        <span>
+            Universitas Amikom Yogyakarta
+        </span>
+    </section>
+    <main class="form-container">
+        <h2>
+            Data Calon Mahasiswa
+        </h2>
+        <p class="form-description">
+            Silakan isi data berikut dengan benar dan lengkap.
+        </p>
+        <div id="successMessage" class="success-message">
+            Pendaftaran berhasil divalidasi. Data siap diproses.
+        </div>
+        <form id="registrationForm">
+            <div class="form-group">
+                <label for="nama">
+                    Nama Lengkap <span class="required">*</span>
+                </label>
+                <input
+                    type="text"
+                    id="nama"
+                    name="nama"
+                    placeholder="Masukkan nama lengkap">
+                <p id="namaError" class="error-message">
+                    Nama lengkap wajib diisi.
+                </p>
+            </div>
+            <div class="form-group">
+                <label for="email">
+                    Email <span class="required">*</span>
+                </label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="contoh@email.com">
+                <p id="emailError" class="error-message">
+                    Email wajib diisi dengan format yang benar.
+                </p>
+            </div>
+            <div class="form-group">
+                <label for="telepon">
+                    Nomor Telepon <span class="required">*</span>
+                </label>
+                <input
+                    type="tel"
+                    id="telepon"
+                    name="telepon"
+                    placeholder="08xxxxxxxxxx">
+                <p id="teleponError" class="error-message">
+                    Nomor telepon wajib diisi.
+                </p>
+            </div>
+            <div class="form-group">
+                <label for="tanggal">
+                    Tanggal Lahir <span class="required">*</span>
+                </label>
+                <input
+                    type="date"
+                    id="tanggal"
+                    name="tanggal">
+            </div>
+            <div class="form-group">
+                <label>
+                    Jenis Kelamin <span class="required">*</span>
+                </label>
+                <div class="radio-group">
+                    <label class="radio-option">
+                        <input
+                            type="radio"
+                            name="gender"
+                            value="Laki-laki">
+                        Laki-laki
+                    </label>
+                    <label class="radio-option">
+                        <input
+                            type="radio"
+                            name="gender"
+                            value="Perempuan">
+                        Perempuan
+                    </label>
+                </div>
+                <p id="genderError" class="error-message">
+                    Silakan pilih jenis kelamin.
+                </p>
+            </div>
+            <div class="form-group">
+                <label for="prodi">
+                    Program Studi <span class="required">*</span>
+                </label>
+                <select id="prodi" name="prodi">
+                    <option value="">
+                        -- Pilih Program Studi --
+                    </option>
+                    <option value="Sistem Informasi">
+                        S1 Sistem Informasi
+                    </option>
+                    <option value="Informatika">
+                        S1 Informatika
+                    </option>
+                    <option value="Teknologi Informasi">
+                        S1 Teknologi Informasi
+                    </option>
+                    <option value="Manajemen Informatika">
+                        D3 Manajemen Informatika
+                    </option>
+                </select>
+                <p id="prodiError" class="error-message">
+                    Silakan pilih program studi.
+                </p>
+            </div>
+            <div class="form-group">
+                <label for="dokumen">
+                    Upload Dokumen <span class="required">*</span>
+                </label>
+                <input
+                    type="file"
+                    id="dokumen"
+                    name="dokumen"
+                    accept=".pdf,.jpg,.jpeg,.png">
+                <p class="file-info">
+                    Format yang diperbolehkan: PDF, JPG, JPEG, atau PNG.
+                </p>
+                <p id="fileError" class="error-message">
+                    Silakan upload dokumen.
+                </p>
+            </div>
+            <div class="form-group">
+                <div class="checkbox-group">
+                    <input
+                        type="checkbox"
+                        id="agreement"
+                        name="agreement">
+                    <label for="agreement">
+                        Saya menyatakan bahwa data yang saya isi
+                        sudah benar.
+                    </label>
+                </div>
+                <p id="agreementError" class="error-message">
+                    Anda harus menyetujui pernyataan ini.
+                </p>
+            </div>
+            <div class="button-group">
+                <button
+                    type="submit"
+                    class="submit-button">
+                    Kirim Pendaftaran
+                </button>
+                <button
+                    type="reset"
+                    class="reset-button">
+                    Reset
+                </button>
+            </div>
+        </form>
+    </main>
+    <footer>
+        <p>
+            &copy; 2026 Universitas Amikom Yogyakarta
+        </p>
+        <p>
+            Penerimaan Mahasiswa Baru
+        </p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>
